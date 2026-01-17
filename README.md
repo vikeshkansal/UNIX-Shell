@@ -1,6 +1,7 @@
 # Custom C Shell
 
 A robust custom shell implementation in C, designed for OSN functionality. It supports standard shell features along with custom built-ins for enhanced navigation and process management.
+This shell is POSIX-Compliant.
 
 ## Features
 
